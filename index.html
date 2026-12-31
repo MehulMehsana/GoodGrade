@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GOOD GRADE — Single-Origin Dry Fruits</title>
+  <meta
+    name="description"
+    content="GOOD GRADE crafts single-origin, hand-graded dry fruits. Whole almonds, jumbo cashews, emerald pistachios, Kashmiri walnuts, royal dates, and golden figs."
+  />
+  <meta name="theme-color" content="#191512" />
+  <meta property="og:title" content="GOOD GRADE — Single-Origin Dry Fruits" />
+  <meta
+    property="og:description"
+    content="Single-origin, unbleached dry fruits graded for whole-kernel perfection and delivered fresh on dispatch."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/hero-spread.jpg" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Top Announcement Bar -->
+  <div class="announcement-bar" id="announcementBar">
+    <span>2026 Single-Harvest Lots Now Available</span>
+    <span class="dot-sep" aria-hidden="true">·</span>
+    <span>Direct Inquiry &amp; Chilled Dispatch</span>
+  </div>
+
+  <!-- Primary Navigation -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-inner" aria-label="Primary Navigation">
+      <div class="nav-left">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#collection">Collection</a></li>
+          <li><a href="#standard">The Standard</a></li>
+          <li><a href="#tasting-box">Custom Box</a></li>
+        </ul>
+      </div>
+
+      <a href="#top" class="brand-mark" aria-label="GOOD GRADE Home">
+        <svg class="brand-emblem" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 2L20 12L12 22L4 12L12 2Z" stroke="currentColor" stroke-width="1.2" />
+          <path d="M12 7L16 12L12 17L8 12L12 7Z" fill="currentColor" />
+        </svg>
+        <span class="brand-name">GOOD GRADE</span>
+      </a>
+
+      <div class="nav-right">
+        <ul class="nav-links nav-links-right">
+          <li><a href="#editorial">Pairings</a></li>
+          <li><a href="#origins">Origins</a></li>
+        </ul>
+        <button class="icon-btn" id="searchToggleBtn" aria-label="Search collection">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <circle cx="11" cy="11" r="7" />
+            <path d="M20 20L16.2 16.2" stroke-linecap="round" />
+          </svg>
+        </button>
+        <button class="bag-btn" id="bagToggleBtn" aria-label="Open selection list">
+          <span class="bag-label">Selection</span>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <div class="mobile-nav-inner">
+      <div class="mobile-nav-header">
+        <span class="brand-name">GOOD GRADE</span>
+        <button class="close-btn" id="mobileNavClose" aria-label="Close menu">&times;</button>
+      </div>
+      <ul class="mobile-nav-links">
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#standard">The Standard</a></li>
+        <li><a href="#editorial">Pairings</a></li>
+        <li><a href="#origins">Origins</a></li>
+        <li><a href="#tasting-box">Custom Tasting Box</a></li>
+      </ul>
+      <p class="mobile-nav-foot">Single-origin, unbleached dry fruits packed fresh on dispatch.</p>
+    </div>
+  </div>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+    <div class="search-overlay-inner">
+      <div class="search-bar-row">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search almonds, pistachios, W180, Kashmir, sweet..."
+          autocomplete="off"
+          aria-label="Search products"
+        />
+        <button class="close-btn" id="searchCloseBtn" aria-label="Close search">&times;</button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Featured harvest">
+      <div class="hero-media">
+        <img
+          src="assets/hero-spread.jpg"
+          alt="Whole almonds, green pistachios, royal Medjool dates, walnut halves, and golden raisins artfully arranged directly on dark honed travertine stone"
+          class="hero-img"
+          id="heroImg"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="eyebrow eyebrow-light reveal">
+          <span class="eyebrow-line"></span>
+          Single-Origin Dry Fruits · Harvest 2026
+        </p>
+        <h1 class="hero-title reveal reveal-delay-1">
+          Pure harvest.<br />
+          <em>Never compromised.</em>
+        </h1>
+        <p class="hero-subtitle reveal reveal-delay-2">
+          Whole-kernel almonds, emerald pistachios, jumbo cashews, and sun-dried orchard fruits—hand-graded at origin, free of glaze or fillers.
+        </p>
+        <div class="hero-actions reveal reveal-delay-3">
+          <a href="#collection" class="btn btn-light">Explore Collection</a>
+          <a href="#standard" class="btn-link btn-link-light">How We Grade</a>
+        </div>
+      </div>
+
+      <div class="hero-footer">
+        <div class="hero-meta">
+          <span>No Oils</span>
+          <span class="meta-dot"></span>
+          <span>No Refined Sugar</span>
+          <span class="meta-dot"></span>
+          <span>Whole-Kernel Certified</span>
+        </div>
+        <a href="#collection" class="scroll-cue" aria-label="Scroll to collection">
+          <span>Scroll</span>
+          <span class="scroll-line"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Seamless Ticker -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Mamra Almonds</span><span class="m-diamond">◆</span>
+        <span>W180 Jumbo Cashews</span><span class="m-diamond">◆</span>
+        <span>Emerald Pistachios</span><span class="m-diamond">◆</span>
+        <span>Kashmiri Walnut Halves</span><span class="m-diamond">◆</span>
+        <span>Royal Medjool Dates</span><span class="m-diamond">◆</span>
+        <span>Golden Orchard Figs</span><span class="m-diamond">◆</span>
+        <span>Mamra Almonds</span><span class="m-diamond">◆</span>
+        <span>W180 Jumbo Cashews</span><span class="m-diamond">◆</span>
+        <span>Emerald Pistachios</span><span class="m-diamond">◆</span>
+        <span>Kashmiri Walnut Halves</span><span class="m-diamond">◆</span>
+        <span>Royal Medjool Dates</span><span class="m-diamond">◆</span>
+        <span>Golden Orchard Figs</span><span class="m-diamond">◆</span>
+        <span>Mamra Almonds</span><span class="m-diamond">◆</span>
+        <span>W180 Jumbo Cashews</span><span class="m-diamond">◆</span>
+        <span>Emerald Pistachios</span><span class="m-diamond">◆</span>
+        <span>Kashmiri Walnut Halves</span><span class="m-diamond">◆</span>
+        <span>Royal Medjool Dates</span><span class="m-diamond">◆</span>
+        <span>Golden Orchard Figs</span><span class="m-diamond">◆</span>
+      </div>
+    </div>
+
+    <!-- Collection Section -->
+    <section class="section collection-section" id="collection">
+      <div class="container">
+        <div class="section-head split-head reveal">
+          <div>
+            <p class="eyebrow">The Archive</p>
+            <h2 class="section-title">Six single-origin <em>lots.</em></h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter collection">
+            <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All Lots</button>
+            <button class="filter-btn" data-filter="nuts" role="tab" aria-selected="false">Raw Nuts</button>
+            <button class="filter-btn" data-filter="fruits" role="tab" aria-selected="false">Sun-Dried Fruits</button>
+            <button class="filter-btn" data-filter="reserve" role="tab" aria-selected="false">Reserve Grade</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Grading Standard Band (Dark Contrast) -->
+    <section class="section dark-section standard-section" id="standard">
+      <div class="container">
+        <div class="standard-grid">
+          <div class="standard-media reveal">
+            <div class="standard-image-frame">
+              <img
+                src="assets/origin-craft.jpg"
+                alt="Overhead botanical specimen flat-lay of neatly graded rows of raw almonds, emerald pistachios, walnut halves, royal Medjool dates, and golden dried figs resting directly on unbleached linen beside a vintage brass caliper"
+                loading="lazy"
+              />
+            </div>
+            <div class="standard-caption">
+              <span>Specimen Lot 04/26</span>
+              <span>Optical &amp; Hand Calibration</span>
+            </div>
+          </div>
+
+          <div class="standard-content reveal reveal-delay-1">
+            <p class="eyebrow eyebrow-light">
+              <span class="eyebrow-line"></span>
+              The Good Grade Standard
+            </p>
+            <h2 class="section-title light-title">
+              Precision before <em>packaging.</em>
+            </h2>
+            <p class="standard-lead">
+              Most dry fruit is blended across harvests and coated for artificial shine. We grade every single lot strictly by kernel intactness, natural oil density, and moisture balance.
+            </p>
+
+            <div class="pillar-list" id="pillarList">
+              <button class="pillar-item is-active" data-pillar="0" type="button">
+                <div class="pillar-top">
+                  <span class="pillar-num">01</span>
+                  <span class="pillar-title">Kernel Calibration</span>
+                  <span class="pillar-arrow">+</span>
+                </div>
+                <div class="pillar-body">
+                  <p>Each almond, cashew, and walnut half is caliper-sorted to ensure uniform size, crisp symmetry, and less than 1.5% split kernels inside every pouch.</p>
+                </div>
+              </button>
+
+              <button class="pillar-item" data-pillar="1" type="button">
+                <div class="pillar-top">
+                  <span class="pillar-num">02</span>
+                  <span class="pillar-title">Zero-Glaze Sun Drying</span>
+                  <span class="pillar-arrow">+</span>
+                </div>
+                <div class="pillar-body">
+                  <p>Our dates, figs, raisins, and apricots dry slowly under open mountain sun or gentle airflow—never dipped in vegetable oils, sulfur bleach, or sugar syrups.</p>
+                </div>
+              </button>
+
+              <button class="pillar-item" data-pillar="2" type="button">
+                <div class="pillar-top">
+                  <span class="pillar-num">03</span>
+                  <span class="pillar-title">Single-Season Traceability</span>
+                  <span class="pillar-arrow">+</span>
+                </div>
+                <div class="pillar-body">
+                  <p>Every pouch carries its orchard region and harvest window. No stale warehouse carry-overs, no anonymous multi-country blending.</p>
+                </div>
+              </button>
+
+              <button class="pillar-item" data-pillar="3" type="button">
+                <div class="pillar-top">
+                  <span class="pillar-num">04</span>
+                  <span class="pillar-title">Nitrogen-Flushed Freshness</span>
+                  <span class="pillar-arrow">+</span>
+                </div>
+                <div class="pillar-body">
+                  <p>Sealed in matte oxygen-barrier pouches moments after grading so natural oils stay sweet, fragrant, and crisp from first crack to final bite.</p>
+                </div>
+              </button>
+            </div>
+
+            <!-- Live Spec Telemetry -->
+            <div class="spec-grid" id="specGrid">
+              <div class="spec-cell">
+                <span class="spec-label">Whole Ratio</span>
+                <span class="spec-val" id="specVal1">98.5%</span>
+                <div class="spec-bar"><span id="specBar1" style="width: 98.5%"></span></div>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">Additives</span>
+                <span class="spec-val" id="specVal2">0.0%</span>
+                <div class="spec-bar"><span id="specBar2" style="width: 2%"></span></div>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-label">Harvest Age</span>
+                <span class="spec-val" id="specVal3">Current</span>
+                <div class="spec-bar"><span id="specBar3" style="width: 94%"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Pairing Spreads -->
+    <section class="section editorial-section" id="editorial">
+      <div class="container">
+        <div class="editorial-row">
+          <div class="editorial-image-wrap reveal">
+            <img
+              src="assets/figs.jpg"
+              alt="Sun-dried golden figs resting directly on cream travertine stone, one gently opened revealing amber seeds"
+              loading="lazy"
+            />
+          </div>
+          <div class="editorial-copy reveal reveal-delay-1">
+            <p class="eyebrow">Tasting Note 01 · Honeyed &amp; Soft</p>
+            <h2 class="section-title">Sun-dried to <em>caramel depth.</em></h2>
+            <p class="body-copy">
+              Picked once the fruit bends gently on the branch, our golden figs collapse slowly into a chewy, amber-seeded core. Expect delicate notes of wild blossom honey, toasted hay, and mineral warmth.
+            </p>
+            <div class="pairing-tags">
+              <span>Paired with Aged Pecorino</span>
+              <span>Morning Sourdough</span>
+              <span>Cardamom Black Tea</span>
+            </div>
+            <button class="btn btn-dark" type="button" data-inspect="figs">Inspect Lot</button>
+          </div>
+        </div>
+
+        <div class="editorial-row editorial-reverse">
+          <div class="editorial-image-wrap reveal">
+            <img
+              src="assets/pistachios.jpg"
+              alt="Vibrant emerald-green cracked and shelled Iranian pistachios scattered directly on pale unbleached linen"
+              loading="lazy"
+            />
+          </div>
+          <div class="editorial-copy reveal reveal-delay-1">
+            <p class="eyebrow">Tasting Note 02 · Bright &amp; Savory</p>
+            <h2 class="section-title">Emerald green, <em>lightly dry-roasted.</em></h2>
+            <p class="body-copy">
+              High-altitude desert nights lock vibrant chlorophyll and sweet natural oils inside every shell. We dry-roast in small cast-iron drums with nothing more than a whisper of flaky sea salt.
+            </p>
+            <div class="pairing-tags">
+              <span>Single-Origin Espresso</span>
+              <span>Dark Chocolate 70%</span>
+              <span>Saffron Infusions</span>
+            </div>
+            <button class="btn btn-dark" type="button" data-inspect="pistachios">Inspect Lot</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Origins & Craft Strip -->
+    <section class="section origins-section" id="origins">
+      <div class="container">
+        <div class="section-head center-head reveal">
+          <p class="eyebrow">Direct Origin Philosophy</p>
+          <h2 class="section-title">Grown slowly. <em>Selected strictly.</em></h2>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle-card reveal">
+            <span class="principle-index">I</span>
+            <h3>Single-Origin Lots</h3>
+            <p>From the sunlit slopes of Kashmir to mineral-rich arid plateaus, every dry fruit variety comes exclusively from the micro-climate where it reaches peak oil and aroma.</p>
+          </article>
+          <article class="principle-card reveal reveal-delay-1">
+            <span class="principle-index">II</span>
+            <h3>Whole &amp; Unbleached</h3>
+            <p>We refuse artificial polishing, sulfur brightening, or syrup baths. Natural creases, golden tones, and deep emerald kernels are the true signature of honest fruit.</p>
+          </article>
+          <article class="principle-card reveal reveal-delay-2">
+            <span class="principle-index">III</span>
+            <h3>Sealed On Dispatch</h3>
+            <p>Your order is portioned from cool-stored reserve harvests and sealed in opaque matte pouches designed to protect delicate fats from light and humidity.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Custom Tasting Box Builder -->
+    <section class="section box-section" id="tasting-box">
+      <div class="container">
+        <div class="box-shell reveal">
+          <div class="box-header">
+            <div>
+              <p class="eyebrow">Curate Your Selection</p>
+              <h2 class="section-title">Build a 4-lot <em>Tasting Box.</em></h2>
+              <p class="body-copy-sm">Select any four 250g single-origin lots to assemble a bespoke 1kg assortment for personal tasting, gifting, or trade inquiry.</p>
+            </div>
+            <div class="box-summary-pill">
+              <span id="boxProgressText">0 / 4 selected</span>
+              <span class="pill-sep">·</span>
+              <span id="boxWeightText">0g total</span>
+            </div>
+          </div>
+
+          <!-- Selected Slots -->
+          <div class="box-slots" id="boxSlots" aria-label="Selected tasting box slots">
+            <!-- Dynamically populated -->
+          </div>
+
+          <!-- Quick Picker Grid -->
+          <div class="box-picker-grid" id="boxPickerGrid">
+            <!-- Dynamically populated -->
+          </div>
+
+          <div class="box-footer">
+            <div class="box-savings-note" id="boxSavingsNote">
+              Choose 4 single-origin lots to complete your custom 1kg Tasting Box.
+            </div>
+            <div class="box-actions">
+              <button class="btn-link" id="boxClearBtn" type="button">Clear Selection</button>
+              <button class="btn btn-dark" id="boxAddBtn" type="button" disabled>Add Box to Selection</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Band -->
+    <section class="section newsletter-section">
+      <div class="container">
+        <div class="newsletter-inner reveal">
+          <p class="eyebrow">First-Harvest Dispatch</p>
+          <h2 class="section-title">Notes from the <em>next harvest.</em></h2>
+          <p class="body-copy-sm">Receive early access when limited seasonal lots arrive from origin. Occasional letters, never noise.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="Enter your email address" required aria-label="Email address" />
+            <button type="submit" class="btn btn-dark">Join List</button>
+          </form>
+          <p class="newsletter-feedback" id="newsletterFeedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Architectural Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <div class="footer-wordmark">
+            <svg class="brand-emblem" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2L20 12L12 22L4 12L12 2Z" stroke="currentColor" stroke-width="1.2" />
+              <path d="M12 7L16 12L12 17L8 12L12 7Z" fill="currentColor" />
+            </svg>
+            <span>GOOD GRADE</span>
+          </div>
+          <p class="footer-tagline">
+            Single-origin dry fruits graded for whole-kernel perfection, raw natural oils, and unhurried flavor.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Collection</h4>
+          <ul>
+            <li><a href="#collection" data-footer-filter="nuts">Raw Nuts</a></li>
+            <li><a href="#collection" data-footer-filter="fruits">Sun-Dried Fruits</a></li>
+            <li><a href="#collection" data-footer-filter="reserve">Reserve Grade</a></li>
+            <li><a href="#tasting-box">Custom Tasting Box</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>The House</h4>
+          <ul>
+            <li><a href="#standard">The Grading Standard</a></li>
+            <li><a href="#editorial">Tasting Pairings</a></li>
+            <li><a href="#origins">Origin Philosophy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:hello@goodgrade.com">hello@goodgrade.com</a></li>
+            <li><span>Mon – Sat, 9:00 – 18:00</span></li>
+            <li><span>Retail &amp; Wholesale Inquiry</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-monument" aria-hidden="true">GOOD GRADE</div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 GOOD GRADE. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="#standard">Quality Charter</a>
+          <a href="#top">Back to Top &uarr;</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-backdrop" id="quickViewModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+    <div class="modal-panel">
+      <button class="modal-close" id="qvCloseBtn" aria-label="Close product view">&times;</button>
+      <div class="qv-grid">
+        <div class="qv-media">
+          <img id="qvImg" src="" alt="" />
+          <span class="qv-grade-badge" id="qvGrade"></span>
+        </div>
+        <div class="qv-body">
+          <p class="eyebrow" id="qvOrigin"></p>
+          <h2 class="qv-title" id="qvTitle"></h2>
+          <p class="qv-notes-lead" id="qvNotes"></p>
+          <p class="qv-desc" id="qvDesc"></p>
+
+          <div class="qv-meters" id="qvMeters"></div>
+
+          <div class="qv-weight-group">
+            <span class="qv-label">Preferred Pack Size</span>
+            <div class="weight-pills" id="qvWeights">
+              <button type="button" class="weight-pill is-active" data-weight="250g">250g</button>
+              <button type="button" class="weight-pill" data-weight="500g">500g</button>
+              <button type="button" class="weight-pill" data-weight="1kg">1kg</button>
+            </div>
+          </div>
+
+          <div class="qv-actions">
+            <div class="qty-stepper">
+              <button type="button" id="qvQtyMinus" aria-label="Decrease quantity">&minus;</button>
+              <span id="qvQtyVal">1</span>
+              <button type="button" id="qvQtyPlus" aria-label="Increase quantity">+</button>
+            </div>
+            <button type="button" class="btn btn-dark qv-add-btn" id="qvAddBtn">Add to Selection</button>
+          </div>
+
+          <div class="qv-meta-row" id="qvMetaRow"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Out Selection / Inquiry Drawer -->
+  <div class="drawer-backdrop" id="bagBackdrop" aria-hidden="true">
+    <aside class="bag-drawer" aria-label="Your Selection">
+      <div class="bag-head">
+        <div>
+          <h3>Your Selection</h3>
+          <span class="bag-sub" id="bagSubCount">0 packs selected</span>
+        </div>
+        <button class="close-btn" id="bagCloseBtn" aria-label="Close selection">&times;</button>
+      </div>
+
+      <div class="shipping-meter">
+        <p id="shippingText">Add lots below to prepare a tasting or wholesale inquiry.</p>
+      </div>
+
+      <div class="bag-items" id="bagItems"></div>
+
+      <div class="bag-foot">
+        <div class="bag-subtotal-row">
+          <span>Total Packs</span>
+          <strong id="bagTotalPacks">0</strong>
+        </div>
+        <p class="bag-tax-note">Share your curated list with GOOD GRADE for availability, custom packaging, and dispatch details.</p>
+        <button class="btn btn-dark btn-full" id="checkoutBtn" type="button" disabled>Request Inquiry</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Inquiry Request Modal -->
+  <div class="modal-backdrop" id="checkoutModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-panel modal-compact">
+      <button class="modal-close" id="checkoutCloseBtn" aria-label="Close">&times;</button>
+      <div class="checkout-confirm" id="inquiryFormWrap">
+        <span class="confirm-diamond">◆</span>
+        <p class="eyebrow">Direct Inquiry</p>
+        <h2>Request your <em>selection.</em></h2>
+        <p class="body-copy-sm" id="checkoutSummaryText">
+          Leave your contact details and our team will reply with availability and dispatch information.
+        </p>
+        <form class="inquiry-form" id="inquiryForm">
+          <input type="text" id="inqName" placeholder="Full Name" required aria-label="Full Name" />
+          <input type="email" id="inqEmail" placeholder="Email Address" required aria-label="Email Address" />
+          <input type="tel" id="inqPhone" placeholder="Phone / WhatsApp (Optional)" aria-label="Phone or WhatsApp" />
+          <button class="btn btn-dark btn-full" type="submit">Send Inquiry Request</button>
+        </form>
+      </div>
+
+      <div class="checkout-confirm" id="inquiryDoneWrap" style="display: none;">
+        <span class="confirm-diamond">◆</span>
+        <p class="eyebrow">Inquiry Prepared</p>
+        <h2>Thank you.</h2>
+        <p class="body-copy-sm" id="inquiryDoneText"></p>
+        <div class="inquiry-done-actions">
+          <a class="btn btn-dark btn-full" id="inquiryMailtoLink" href="mailto:hello@goodgrade.com">Open in Email Client</a>
+          <button class="btn-link" id="checkoutDoneBtn" type="button">Continue Exploring</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
